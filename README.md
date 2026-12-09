@@ -1,5 +1,18 @@
 
+
+<div align="center">
+
 # Hi, I'm Sushant Bhattarai
+
+### BSc Computer Science Graduate | Software & Web Development
+https://www.linkedin.com/in/sushant-bhattarai-191a0b230/
+sushantbhattarai17@gmail.com
+**Open to Graduate & Junior Developer Opportunities**
+
+</div>
+
+---
+
 
 ### BSc Computer Science Graduate | Software & Web Development
 
