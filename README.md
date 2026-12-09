@@ -5,8 +5,12 @@
 # Hi, I'm Sushant Bhattarai
 
 ### BSc Computer Science Graduate | Software & Web Development
-https://www.linkedin.com/in/sushant-bhattarai-191a0b230/
-sushantbhattarai17@gmail.com
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sushant-bhattarai-191a0b230/
+)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sushantbhattarai17@gmail.com)
+
+
 **Open to Graduate & Junior Developer Opportunities**
 
 </div>
