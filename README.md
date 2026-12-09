@@ -78,13 +78,23 @@ An ongoing personal project focused on expanding my technical knowledge and prac
 
 **Status:** In Development
 
+
 ## Currently Developing
 
-- Programming proficiency and software development skills
-- Web development knowledge
-- Database design and management
-- Clean, maintainable coding practices
-- Practical project development experience
+### AI Career Assistant — Full-Stack AI Application
+
+An AI-powered full-stack web application designed to provide personalized career guidance, skill gap analysis, tailored learning roadmaps and professional CV generation based on users' existing skills and target job roles.
+
+The project aims to help individuals strengthen their employability, identify career development opportunities and prepare for the job market through intelligent, personalized recommendations.
+
+**Key Features (Planned):**
+- AI-powered career recommendations
+- Personalized skill gap analysis
+- Career development and learning roadmaps
+- AI-assisted CV generation
+- Interactive and user-friendly interface
+
+**Status:** In Development
 
 ## Career Opportunities
 
